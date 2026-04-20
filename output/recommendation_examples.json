@@ -1,0 +1,61 @@
+[
+  {
+    "query": "Recommend action movies with high revenue and positive sentiment",
+    "filters": {
+      "genres_contains": "Action",
+      "revenue_tier": "high"
+    },
+    "results": [
+      {
+        "title": "The Dark Knight",
+        "genres": "Action|Crime|Drama",
+        "runtime": 152
+      }
+    ],
+    "explanation": "These movies match your query 'Recommend action movies with high revenue and positive sentiment' based on genre and revenue criteria. They are highly recommended for their quality and popularity."
+  },
+  {
+    "query": "Summarize preferences for user based on their ratings and movie overviews",
+    "filters": {},
+    "results": [
+      {
+        "title": "The Shawshank Redemption",
+        "genres": "Drama",
+        "runtime": 142
+      },
+      {
+        "title": "The Godfather",
+        "genres": "Crime|Drama",
+        "runtime": 175
+      },
+      {
+        "title": "The Dark Knight",
+        "genres": "Action|Crime|Drama",
+        "runtime": 152
+      }
+    ],
+    "explanation": "These movies match your query 'Summarize preferences for user based on their ratings and movie overviews' based on genre and revenue criteria. They are highly recommended for their quality and popularity."
+  },
+  {
+    "query": "Compare movies based on budget and revenue",
+    "filters": {},
+    "results": [
+      {
+        "title": "The Shawshank Redemption",
+        "genres": "Drama",
+        "runtime": 142
+      },
+      {
+        "title": "The Godfather",
+        "genres": "Crime|Drama",
+        "runtime": 175
+      },
+      {
+        "title": "The Dark Knight",
+        "genres": "Action|Crime|Drama",
+        "runtime": 152
+      }
+    ],
+    "explanation": "These movies match your query 'Compare movies based on budget and revenue' based on genre and revenue criteria. They are highly recommended for their quality and popularity."
+  }
+]

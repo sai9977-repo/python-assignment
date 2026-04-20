@@ -1,0 +1,4 @@
+movieid,title,imdbid,overview,productioncompanies,releasedate,budget,revenue,runtime,language,genres,status
+1,The Shawshank Redemption,tt0111161,"Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",Castle Rock Entertainment,1994-09-23,25000000,28341469,142,en,Drama,Released
+2,The Godfather,tt0068646,The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.,Paramount Pictures,1972-03-24,6000000,134966411,175,en,Crime|Drama,Released
+3,The Dark Knight,tt0468569,"When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",Warner Bros. Pictures,2008-07-18,185000000,1004558444,152,en,Action|Crime|Drama,Released
